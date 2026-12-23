@@ -351,7 +351,7 @@ subagent create_order:
                 with cancelationReason=...
                 set @variables.orderId=""
                 set @variables.subagentGate=""
-                run @actions.transition_to_manage_orders
+                transition to @subagent.manage_orders
                 available when @variables.orderId != ""
             getMenuItems: @actions.getMenuItems
                 with storefrontId=@variables.storefrontId
